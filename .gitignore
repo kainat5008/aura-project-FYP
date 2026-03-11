@@ -1,0 +1,11 @@
+/.venv/
+/venv/
+/datasets/
+
+.env
+.env.example
+
+/aura.db
+
+*.md
+!README.md
